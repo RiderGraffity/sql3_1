@@ -1,0 +1,1 @@
+﻿SELECT [Name] FROM Departments WHERE [Financing] < 11000 OR[Financing] >  25000; 
